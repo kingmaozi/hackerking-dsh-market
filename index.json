@@ -332,6 +332,16 @@
       },
       "versions": [
         {
+          "version": "0.4.6",
+          "publishTimestamp": 1796280733,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.4.5",
           "publishTimestamp": 1796146067,
           "source": {
@@ -344,16 +354,6 @@
         {
           "version": "0.4.3",
           "publishTimestamp": 1795992862,
-          "source": {
-            "type": "npm"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.5 <0.3.0-0"
-          }
-        },
-        {
-          "version": "0.4.2",
-          "publishTimestamp": 1795844182,
           "source": {
             "type": "npm"
           },
